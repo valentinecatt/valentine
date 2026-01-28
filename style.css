@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f6c6d3;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.hidden { display: none; }
+
+.card {
+  width: min(720px, 92vw);
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 800;
+  color: #222;
+}
+
+.cat {
+  width: min(320px, 70vw);
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+}
+
+.buttons {
+  display: inline-flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+
+  /* Quan trọng: không dùng position absolute => không chồng lên nhau */
+  flex-wrap: nowrap;
+}
+
+.yes-button,
+.no-button {
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.yes-button {
+  background: #3ea34a;
+  color: #fff;
+
+  /* Mượt khi tăng size */
+  transition: font-size 120ms ease, padding 120ms ease;
+}
+
+.no-button {
+  background: #b3534d;
+  color: #fff;
+}
